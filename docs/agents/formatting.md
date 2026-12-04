@@ -1,5 +1,8 @@
 # Formatting and hooks
 
-The hk pre-commit hook runs `oxfmt` on staged JS, TS, JSON, CSS, HTML and YAML, and re-stages fixes. It formats native Swift through `swift format`. Run `mise install` to install the tools and hooks.
+Run `mise install` to install the tools and hooks. The pre-push hook runs
+`mise run gate`, which prepares the pinned sidecars for native tests.
 
-Repair hook failures instead of bypassing them. Watch `.github/workflows/*.yml`, root configuration files, and touched JSON/CSS/HTML/YAML. `oxfmt` excludes `docs/`, native assets/build outputs, Markdown and TOML; refer to `.oxfmtrc.json`. Use `pnpm format:check` when validating JS/TS formatting without making edits.
+Use `pnpm format` to format files covered by `.oxfmtrc.json` and
+`swift format format --in-place` for changed native Swift files. Run
+`pnpm format:check` to check formatting.

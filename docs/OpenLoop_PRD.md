@@ -1,5 +1,5 @@
 > Historical product specification for the retired React/Tauri implementation.
-> Current architecture and behavior: [CONTEXT.md](../CONTEXT.md), [native/README.md](../native/README.md).
+> Current architecture and behavior: [GLOSSARY.md](../GLOSSARY.md), [native/README.md](../native/README.md).
 
 # OpenLoop Product Requirements Document
 

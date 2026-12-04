@@ -37,5 +37,14 @@ updates:
       codeql-action:
         patterns:
           - "github/codeql-action*"
+        update-types:
+          - "minor"
+          - "patch"
+      github-actions:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
     cooldown:
       default-days: 7
